@@ -1,0 +1,18 @@
+{
+  "name": "capstone",
+  "version": "1.0.0",
+  "title": "مكتبة capstone للغة APL",
+  "description": "مفكك التعليمات البرمجية. كلمات عربية للغة APL تلف حزمة capstone.",
+  "entry": "capstone_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "capstone"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "capstone"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-capstone"
+}
